@@ -8,7 +8,7 @@ async function startServer() {
   try {
     await connectDatabase();
     const userCount = await User.countDocuments();
-    if (userCount === 0 && env.nodeEnv !== 'production') {
+    if (userCount === 0) {
       console.log('[Server] Empty database detected; seeding demo data...');
       await seedDatabase(false);
       console.log('[Server] Demo data seeded.');
