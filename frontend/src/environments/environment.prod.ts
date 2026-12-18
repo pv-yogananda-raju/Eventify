@@ -1,4 +1,4 @@
 export const environment = {
   production: true,
-  apiUrl: 'https://eventify-api.onrender.com/api',
+  apiUrl: 'https://eventify-api-pidq.onrender.com/api',
 };
