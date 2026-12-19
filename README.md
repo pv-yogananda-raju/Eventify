@@ -7,7 +7,7 @@ A full-stack **Event Management System** built with **Angular 19**, **Node.js**,
 - **Project Chief**: P V Yogananda Raju
 
 ## Tech Stack
-- **Frontend**: Angular 19, TypeScript, Tailwind CSS, Angular Material, Chart.js, Lucide Icons
+- **Frontend**: React TypeScript, Tailwind CSS, Angular Material, Chart.js, Lucide Icons
 - **Backend**: Node.js, Express.js, TypeScript, JWT, bcryptjs, Zod, Helmet, CORS, Rate Limiting, QRCode
 - **Database**: MongoDB with Mongoose ODM (10 normalized collections + aggregation pipelines + atomic operations)
 
