@@ -4,7 +4,6 @@ A full-stack **Event Management System** built with **Angular 19**, **Node.js**,
 
 ### Project Team
 - **Project Developers**: Rohit B Somaraddi, Preethem S
-- **Project Chief**: P V Yogananda Raju
 
 ## Tech Stack
 - **Frontend**: React TypeScript, Tailwind CSS, Angular Material, Chart.js, Lucide Icons
